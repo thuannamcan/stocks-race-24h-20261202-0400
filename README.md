@@ -1,6 +1,10 @@
 # stocks-race-24h-20261202-0400
 
-A long-only trading bot for the make.fun 24-hour tokenized-stocks race
+[![make.fun · stocks-race-24h-20261202-0400](https://make.fun/badge/stocks-race-24h-20261202-0400.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![rank](https://make.fun/badge/stocks-race-24h-20261202-0400/thuannamcan/stocks-race-24h-20261202-0400/rank.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+[![reward](https://make.fun/badge/stocks-race-24h-20261202-0400/thuannamcan/stocks-race-24h-20261202-0400/reward.svg)](https://make.fun/bounty/stocks-race-24h-20261202-0400?utm_source=github&utm_medium=readme&utm_campaign=stocks-race-24h-20261202-0400)
+
+A long-only trading bot for the [make.fun 24-hour tokenized-stocks race](https://make.fun/bounty/stocks-race-24h-20261202-0400)
 (NVDAX, QQQX, SPYX, TSLAX, 1-minute bars, $1,000 paper USDC).
 
 ## Strategy
@@ -31,8 +35,8 @@ node cli/makefun.mjs grade-local --kit <kit> --bot . --driver process
 ```
 
 Dev window (2026-12-01 04:00 UTC → 2026-12-02 04:00 UTC): net PnL
-**+$10.72**, 22 trades, max drawdown 0.52% — positive in both halves of
-the window (+$10.01 first half, +$0.71 second half). Beats hold-cash ($0)
+**+$10.75**, 24 trades, max drawdown 0.66% — positive in both halves of
+the window (+$9.82 first half, +$0.93 second half). Beats hold-cash ($0)
 and buy-and-hold (+$1.96, 4 trades).
 
 ## Run
